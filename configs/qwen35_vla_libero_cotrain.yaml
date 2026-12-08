@@ -1,0 +1,25 @@
+baseline: qwen35_vla
+# Use all action episodes and VQA examples in the supplied manifest.
+# First-turn data includes 573 successful trajectories and 672 verified hindsight relabels.
+include_vqa: true
+image_size: 448
+seed: 42
+total_steps: 35000
+lr_total_steps: 30000
+warmup_steps: 5000
+min_lr_rate: 0.1
+base_lr: 0.000025
+backbone_lr_multiplier: 0.4
+action_lr_multiplier: 4.0
+action_to_vqa: 6.0
+action_loss_weight: 1.0
+vqa_loss_weight: 0.1
+vqa_max_length: 1024
+microbatch: 4
+gradient_accumulation: 2
+workers: 8
+save_every: 10000
+weight_decay: 0.00000001
+max_gradient_norm: 1.0
+attention: flash_attention_2
+liger: true
