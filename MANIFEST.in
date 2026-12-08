@@ -1,0 +1,2 @@
+graft src/revise/_vendor/libero-pro
+global-exclude *.py[cod]
